@@ -15,11 +15,11 @@ I design products and build them end to end: web apps, mobile apps, admin dashbo
 
 ## ✨ Featured: Opal UI
 
-**Dashboard components, softly animated.** An open source kit of 28 React components for CRM and admin apps: KPI tiles, charts, a data table, a drag and drop pipeline, toasts and a live flow diagram. Copy any piece into your project with one shadcn command.
+**Dashboard components, softly animated.** An open source kit by [Sikasio](https://sikasio.com) with 28 React components for CRM and admin apps: KPI tiles, charts, a data table, a drag and drop pipeline, toasts and a live flow diagram. Copy any piece into your project with one shadcn command.
 
-<a href="https://opalui.vercel.app"><img src="assets/opal-ui.jpg" alt="Opal UI landing page: Dashboard components, softly animated" width="100%" /></a>
+<a href="https://opalui.sikasio.com"><img src="assets/opal-ui.jpg" alt="Opal UI landing page: Dashboard components, softly animated" width="100%" /></a>
 
-[**Live docs**](https://opalui.vercel.app) · [**Source**](https://github.com/MahmoudSayed0/opal-ui) · `npx shadcn@latest add <component>`
+[**Live docs**](https://opalui.sikasio.com) · [**Source**](https://github.com/sikasio/opal-ui) · `npx shadcn@latest add <component>`
 
 ---
 
